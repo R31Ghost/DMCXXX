@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Combat sim</title>
+    <script type="module" crossorigin src="./assets/index-CBFb88HK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-0JrK8QKh.css">
+  </head>
+  <body>
+    <main>
+      <div id="stage-box">
+        <canvas id="stage" tabindex="0" aria-label="Arena. Keyboard controls are listed in the panel."></canvas>
+        <canvas id="hud" aria-hidden="true"></canvas>
+        <p id="hint" hidden>Click the arena to use the keyboard</p>
+        <p id="status" role="status">Building the arena</p>
+        <button id="tools" type="button">Hide tools</button>
+      </div>
+      <canvas id="timeline" aria-label="What each character did over the last seconds"></canvas>
+    </main>
+    <aside id="panel"></aside>
+    <dialog id="data">
+      <form method="dialog">
+        <h2></h2>
+        <textarea spellcheck="false" aria-label="JSON"></textarea>
+        <p class="error" role="alert"></p>
+        <menu>
+          <button value="apply" type="button">Play this replay</button>
+          <button value="copy" type="button">Copy</button>
+          <button value="download" type="button">Download</button>
+          <button value="close">Close</button>
+        </menu>
+      </form>
+    </dialog>
+  </body>
+</html>
